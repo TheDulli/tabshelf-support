@@ -18,11 +18,16 @@ Spaces are named groups of saved links.
 - The extension popup `Create empty space` action prompts for a name and creates an empty space from the browser toolbar.
 - The extension popup `Open last used space` action reopens the most recent space created or captured from the popup.
 - The extension popup `Recent spaces` list shows up to three recent popup spaces so you can reopen a specific one.
-- `Filter spaces` narrows the current visible space list by space name or saved-link text. Clear the filter to show every space again.
+- `Search spaces and bookmarks` uses case-insensitive partial matching across
+  space names, saved-link names, URLs, and domains. Matching bookmark cards are
+  emphasized while other cards stay visible as context.
 - Drag the space header to reorder spaces.
 - Use the fold button on the left side of a space header to fold or unfold that space.
-- `Fold All` folds or unfolds every visible space; while filtering, hidden spaces are left unchanged.
-- Space header actions include the pin icon to pin or unpin the space, open all saved bookmarks, open the space in a new window, rename the space, or delete it.
+- Matching spaces temporarily unfold during search. Individual fold controls and
+  `Fold All` affect only that search view; clearing search restores the saved fold
+  states.
+- Space header actions include the pin icon to pin or unpin the space, open all saved bookmarks, open the space in a new window, duplicate the space, rename it, or delete it.
+- Duplicating copies the saved links and favicon preferences into a new unfolded, unpinned space. It appears after an unpinned source or at the start of the normal-space section when the source is pinned, and receives a unique name such as `Reading (Copy)` or `Reading (Copy 2)`.
 - Pinned spaces stay grouped at the top of the space list. Unpinning a space moves it to the top of normal spaces.
 - Deleting a space removes that TabShelf space from the local browser bookmark folder.
 

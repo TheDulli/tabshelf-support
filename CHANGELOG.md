@@ -2,8 +2,15 @@
 
 All notable user-facing changes to TabShelf will be documented in this file.
 
-## [Unreleased]
+## [1.8.0] - 2026-09-27
 ### User-facing
+
+- Added a one-click `Duplicate space` header action that copies saved links and
+  bookmark favicon preferences into an unfolded, unpinned space with an
+  automatically unique `(Copy)` name.
+- Expanded the local space search so matching saved bookmarks are emphasized,
+  nonmatching bookmarks stay visible as context, and folded result spaces open
+  temporarily without changing their saved fold state.
 
 
 ## [1.7.0] - 2026-06-08
