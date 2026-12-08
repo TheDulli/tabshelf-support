@@ -1,6 +1,17 @@
-﻿# Changelog
+# Changelog
 
 All notable user-facing changes to TabShelf will be documented in this file.
+
+## [1.9.0] - 2026-12-08
+### User-facing
+
+- See what changed after a TabShelf update in a dismissible new-tab notice, and reopen the installed version’s release notes from Help. (#48)
+- Use Move Up and Move Down in each Space header to reorder Spaces within their pin groups. (#41)
+- Share one space from its header or select several in Library to download an offline HTML file.
+- Preview and import shared spaces while keeping existing spaces and bookmarks.
+- Open JSON backups or HTML share files directly with **Import Spaces** in the new-tab toolbar. (#40)
+- Review the impact of a JSON backup before confirming that it replaces the saved Spaces in the active bookmark root. (#39)
+
 
 ## [1.8.0] - 2026-09-27
 ### User-facing
@@ -145,4 +156,3 @@ All notable user-facing changes to TabShelf will be documented in this file.
 - Inline bookmark name editing now allows mouse text selection while preventing accidental bookmark drag.
 - Theme preference toggle now correctly cycles between `Dark`, `Light`, and `Auto` (was incorrectly stuck on `Auto`).
 - Unfold icon alignment now matches Fold icon baseline in the top toolbar.
-

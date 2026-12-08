@@ -1,4 +1,4 @@
-﻿# TabShelf User Manual
+# TabShelf User Manual
 
 TabShelf replaces the browser new-tab page with a workspace for saving, organizing, and reopening tabs as named spaces.
 
@@ -21,7 +21,7 @@ Spaces are named groups of saved links.
 - `Search spaces and bookmarks` uses case-insensitive partial matching across
   space names, saved-link names, URLs, and domains. Matching bookmark cards are
   emphasized while other cards stay visible as context.
-- Drag the space header to reorder spaces.
+- Drag a space by its header or use `Move Up` and `Move Down` to move it one position within its pinned or unpinned group. Clear the Space filter before reordering.
 - Use the fold button on the left side of a space header to fold or unfold that space.
 - Matching spaces temporarily unfold during search. Individual fold controls and
   `Fold All` affect only that search view; clearing search restores the saved fold
@@ -95,14 +95,17 @@ TabShelf also refreshes the latest recovery snapshot when TabShelf loads or beco
 
 ## Import and Export
 
-Use `Settings` -> `Library` to export or import spaces as JSON.
+Click **Import Spaces** beside **New Space** in the toolbar to open a JSON backup or HTML share file. You can also import through **Settings → Library**.
 
-- `Export Spaces` downloads a JSON backup of your current spaces.
-- `Import Spaces` lets you choose a JSON file to restore.
-- Shelf pinned/unpinned state is included in exports and restored on import.
-- Invalid or duplicate URLs are reported before import so you can choose whether to continue and skip them.
+Use **Export Spaces** in Library to download a JSON backup of your current spaces.
+
+To restore a JSON backup, review the filename, the number of saved Spaces and bookmarks affected, the incoming Spaces and bookmark counts, and any skipped URLs. Choose **Replace Saved Spaces** to replace the saved collection in the active TabShelf bookmark root. An empty backup clears the collection after confirmation. Choose **Cancel** or press Escape to keep the current collection. If the root or saved Spaces change while the preview is open, review the refreshed preview and confirm again. The restore includes each Space's pinned state.
 
 Export before destructive maintenance actions if you want a backup.
+
+Use **Share space** in a space header to download that space immediately. To share several spaces, open **Share Spaces** in Library, select the spaces you want, and click **Create Share File**. The HTML file contains the selected space names, bookmark titles, and URLs. Recipients can open the file offline in their browser.
+
+To add spaces from an HTML share, choose the file with **Import Spaces**. The preview shows its filename, spaces, link count, skipped links, and any conflict renames. Click **Import Spaces** to add the spaces alongside your existing collection, or **Cancel** to leave it unchanged.
 
 ## Settings
 
@@ -118,7 +121,11 @@ The compact Settings menu is focused on quick preferences:
 - `Recovery`: open Dynamic Save enablement, checkpoint interval, snapshot status, restore, Save as Space, and clear controls.
 - `Rate TabShelf`: open the appropriate browser store review page.
 
-Use `Library` for `Bookmark Root`, `Export Spaces`, `Import Spaces`, and `Delete All Spaces`. `Delete All Spaces` removes all TabShelf spaces after backup-aware confirmation.
+Use `Library` for `Bookmark Root`, `Export Spaces`, `Share Spaces`, `Import Spaces`, and `Delete All Spaces`. `Delete All Spaces` removes all TabShelf spaces after backup-aware confirmation.
+
+## What’s new
+
+After a TabShelf update, the new-tab page shows a short summary for the installed version. Choose **View release notes** to read the full notes online. **Dismiss** hides the notice in this browser profile until another update. You can use **What’s new** in Help to open the notes again.
 
 ## Privacy and Data Storage
 
@@ -161,4 +168,3 @@ That is expected. Dynamic Save is a recovery history. Use `Save as Space` or `Sa
 Use the GitHub Issues page for bug reports, feature requests, and support questions:
 
 https://github.com/TheDulli/tabshelf-support/issues
-
